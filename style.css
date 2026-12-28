@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+:root{color-scheme:light;--bg:#eef3f8;--card:#fff;--ink:#14263d;--mut:#54667d;--line:#cbd7e4;--red:#b3202c;--blue:#1d4f91;--on:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1824;--card:#182536;--ink:#e8eef6;--mut:#a3b3c8;--line:#32455e;--red:#ff8a90;--blue:#8fbcff;--on:#0f1824}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1824;--card:#182536;--ink:#e8eef6;--mut:#a3b3c8;--line:#32455e;--red:#ff8a90;--blue:#8fbcff;--on:#0f1824}
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:24px 16px}
+h1{font-size:1.8rem;line-height:1.2;margin:0 0 4px}h2{margin:0 0 12px;font-size:1.2rem}
+p{color:var(--mut);margin:0 0 16px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.box{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c,var(--blue));border-radius:8px;padding:20px}
+.siswa{--c:var(--red)}
+label{display:block;margin:0 0 12px;font-weight:600}
+input[type=text],input[type=password]{display:block;width:100%;margin-top:4px;padding:12px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px}
+button{font:inherit;font-weight:600;padding:12px 18px;border-radius:6px;border:2px solid var(--c,var(--blue));background:var(--c,var(--blue));color:var(--on);cursor:pointer}
+button.alt{background:transparent;color:var(--ink)}
+form button{width:100%}
+.err{color:var(--red);margin:8px 0 0}
+.opsi{display:block;border:1px solid var(--line);border-radius:6px;padding:12px;margin-bottom:8px;font-weight:400}
+.bar{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+[hidden]{display:none!important}
+
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+main{max-width:900px}
+.login{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));background:var(--card);border-radius:24px;overflow:hidden;border:1px solid var(--line);margin-top:4vh}
+.hero{background:#14336b;color:#fff;padding:36px 28px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.hero h1{font-size:2.3rem;font-weight:800;letter-spacing:-.02em;margin:0 0 10px}
+.hero p{color:#d5e2fa;margin:0}
+.ljk{display:grid;gap:10px}
+.ljk div{display:flex;gap:10px}
+.ljk i{width:30px;height:30px;border-radius:50%;border:2px solid #8fb0e8;display:grid;place-items:center;font:600 .8rem system-ui;font-style:normal}
+.ljk i.on{background:#ffc83d;border-color:#ffc83d;color:#14263d}
+.login form{padding:36px 28px}
+.login input[type=email]{display:block;width:100%;margin-top:4px;padding:13px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px}
+.login input[type=password]{border-radius:10px;padding:13px}
+.login button{border-radius:10px;margin-top:6px}
+.box{border-radius:16px}
+.akun{margin:20px 0 0;font-size:.9rem}
+:focus-visible{outline:3px solid #ffa000;outline-offset:2px}
+textarea,select,input.teks,input[type=number]{display:block;width:100%;margin-top:4px;padding:10px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+input[type=number]{width:80px}
+.tab{display:flex;gap:8px;margin-bottom:16px}.tab button{flex:1;width:auto;background:transparent;color:var(--ink);border-color:var(--line)}
+.tab button.aktif{background:#14336b;border-color:#14336b;color:#fff}
+.box{margin-bottom:16px}
+main{max-width:960px}
+.box{border-radius:18px;border-top-width:1px;padding:24px;box-shadow:0 8px 24px #0b1e3d12}
+.sapa{background:#14336b;color:#fff;border-radius:18px;padding:26px 24px;margin-bottom:16px;border-bottom:8px solid #ffc83d}
+.sapa h1{margin:0 0 4px}.sapa p{color:#d5e2fa;margin:0}
+.tab{flex-wrap:wrap}.tab button{padding:9px;min-width:70px}
+input[type=datetime-local],input[type=url]{display:block;width:100%;margin-top:4px;padding:10px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+.mapel{display:inline-block;background:#ffc83d;color:#14263d;border-radius:99px;padding:2px 10px;font-size:.8rem;font-weight:600}
