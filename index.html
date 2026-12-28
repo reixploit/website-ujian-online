@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portal Try Out TKA SD</title>
+<link rel="stylesheet" href="style.css"></head><body><main>
+
+<section id="portal"><div class="login">
+<div class="hero"><div><h1>Selamat datang di Try Out TKA SD</h1><p>Tempat berlatih, belajar, dan memantau kemajuan. Kerjakan dengan jujur dan percaya diri.</p></div><div class="ljk" aria-hidden="true"><div><i class="">A</i><i class="on">B</i><i class="">C</i><i class="">D</i></div><div><i class="">A</i><i class="">B</i><i class="">C</i><i class="on">D</i></div><div><i class="on">A</i><i class="">B</i><i class="">C</i><i class="">D</i></div></div></div>
+<form id="masuk">
+<div class="tab"><button type="button" class="aktif" data-p="murid">Murid</button><button type="button" data-p="guru">Guru</button><button type="button" data-p="sekolah">Sekolah</button><button type="button" data-p="admin">Admin</button></div>
+<h2 id="judul">Login murid</h2>
+<p>Gunakan email dan kata sandi dari sekolah.</p>
+<label>Email<input type="email" name="u" required autocomplete="off"></label>
+<label>Kata sandi<input type="password" name="p" required autocomplete="off"></label>
+<button>Masuk</button>
+<p class="err" role="alert"></p>
+<p class="akun" id="contoh">Akun contoh: murid@contoh.id / murid123</p>
+</form></div></section>
+
+<section id="siswa" hidden>
+<div class="sapa"></div>
+<div class="box siswa"><div class="bar"><h2>Ujian dari guru</h2><strong id="waktu"></strong></div>
+<p>Jangan pindah tab, membuka aplikasi lain, memuat ulang, atau keluar dari layar penuh. Ujianmu akan diblokir.</p>
+<div id="soal"></div>
+<button id="mulai">Mulai ujian</button>
+<div class="bar" id="nav"><button class="alt" id="prev">Sebelumnya</button><button class="alt" id="next">Berikutnya</button><button id="selesai">Selesai ujian</button></div>
+<p id="status" role="status"></p></div>
+<div class="box" id="materi"></div>
+<button class="alt keluar">Keluar</button>
+</section>
+
+<section id="guru" hidden>
+<div class="sapa"></div>
+<div class="box"><h2>Materi belajar (LMS)</h2><form id="up"><label>Judul<input class="teks" name="j" required></label><label>Isi materi<textarea name="t" required></textarea></label><label>Tautan file, opsional (https://)<input type="url" name="l"></label><button>Terbitkan materi</button></form></div>
+<div class="box"><h2>Buat soal</h2>
+<form id="tambah">
+<label>Mata pelajaran<select name="m"><option>Matematika</option><option>Bahasa Indonesia</option></select></label>
+<label>Pertanyaan<textarea name="q" required></textarea></label>
+<label>Pilihan A<input class="teks" name="a" required></label>
+<label>Pilihan B<input class="teks" name="b" required></label>
+<label>Pilihan C<input class="teks" name="c" required></label>
+<label>Pilihan D<input class="teks" name="d" required></label>
+<label>Jawaban benar<select name="k"><option value="0">A</option><option value="1">B</option><option value="2">C</option><option value="3">D</option></select></label>
+<button>Simpan soal</button>
+</form></div>
+<div class="box"><h2>Upload soal (CSV)</h2>
+<p>Di Excel, isi tanpa baris judul: pertanyaan, A, B, C, D, kunci (A–D), mata pelajaran. Simpan sebagai CSV.</p>
+<input type="file" id="file" accept=".csv,text/csv">
+<p id="info" role="status"></p></div>
+<div class="box"><h2>Daftar soal</h2><div id="daftar"></div></div>
+<div class="box"><h2>Pantau dan nilai murid</h2><p>Nilai otomatis bisa kamu ubah.</p>
+<div class="scroll"><table id="rekap"></table></div><p class="analisis"></p><div id="butir"></div><button class="ekspor" hidden>Ekspor ke Excel (CSV)</button></div>
+<button class="alt keluar">Keluar</button>
+</section>
+<section id="kelola" hidden>
+<div class="sapa"></div>
+<div class="box"><h2>Import peserta massal</h2><p>CSV tanpa judul: nama, email, kata sandi, sesi (1 atau 2).</p><input type="file" id="peserta" accept=".csv"><p id="hasilimpor" role="status"></p></div>
+<div class="box" id="jadwal"><h2>Jadwal 2 sesi</h2><p>Kosongkan jika ujian boleh dikerjakan kapan saja.</p><div class="grid">
+<div><label>Sesi 1 mulai<input type="datetime-local" data-j="m1"></label><label>Sesi 1 selesai<input type="datetime-local" data-j="s1"></label></div>
+<div><label>Sesi 2 mulai<input type="datetime-local" data-j="m2"></label><label>Sesi 2 selesai<input type="datetime-local" data-j="s2"></label></div></div></div>
+<div class="box"><h2>Rekap dan ranking</h2><div class="scroll"><table id="rekap2"></table></div><p class="analisis"></p><button class="ekspor" hidden>Ekspor ke Excel (CSV)</button></div>
+<button class="alt keluar">Keluar</button>
+</section>
+</main>
+<script src="script.js"></script></body></html>
